@@ -24,9 +24,11 @@ Narnia is a good introduction to buffer overflow attacks.
 
 ### Smash The Stack
 
-**About:**
+**About:** Smash the Stack is another collection of wargames.
 
-**Difficulty:**
+IO is good practice for buffer overflow.
+
+**Difficulty:** Medium to Advanced
 
 **Link:** [http://smashthestack.org/](http://smashthestack.org/)
 
@@ -40,6 +42,14 @@ Narnia is a good introduction to buffer overflow attacks.
 **Link:** [https://picoctf.com/](https://picoctf.com/)
 
 
+### RingZer0 CTF
+
+**About** RingZer0 Team's online CTF requires registration, but provides many challenges ordered by type, of many levels of difficulty. If you fill out a writeup of your work after you complete a challenge, you will receive coins redeemable for hints in other challenges.
+
+**Difficulty:** Beginner to Advanced
+
+**Link:** [http://ringzer0team.com/](http://ringzer0team.com/)
+
 ***
 
 ## Reading
@@ -49,6 +59,13 @@ Narnia is a good introduction to buffer overflow attacks.
 **About:** A great introduction guide to how x86 assembly language works, useful for Reverse Engineering.
 
 **Link:** [http://www.cs.virginia.edu/~evans/cs216/guides/x86.html](http://www.cs.virginia.edu/~evans/cs216/guides/x86.html)
+
+
+### Intro to Shellcodeing
+
+**About:** A thorough guide to creating and inserting shell codes, and exploiting buffer overflows.
+
+**Link:** [http://www.rootsecure.net/content/downloads/pdf/intro_to_shellcoding.pdf](http://www.rootsecure.net/content/downloads/pdf/intro_to_shellcoding.pdf)
 
 ***
 
