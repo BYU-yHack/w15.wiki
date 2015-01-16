@@ -76,7 +76,12 @@ IO is good practice for buffer overflow.
 
 ## Tools
 
+### Nmap Security Scanner
 
+**About:** A strong open sourced network/port scanner. Also comes with it's own updated version of netcat, ncat.
+This is a command-line tool, but a GUI version is available as ZenMap
+
+**Link:** [http://nmap.org/](http://nmap.org/)
 ***
 
 ## Other
