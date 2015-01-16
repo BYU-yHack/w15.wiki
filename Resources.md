@@ -42,9 +42,9 @@ Narnia is a good introduction to buffer overflow attacks.
 
 ***
 
-### Reading
+## Reading
 
-## Intro x86 Assembly
+### Intro x86 Assembly
 
 **About:** A great introduction guide to how x86 assembly language works, useful for Reverse Engineering.
 
@@ -52,16 +52,16 @@ Narnia is a good introduction to buffer overflow attacks.
 
 ***
 
-### Videos
+## Videos
 
 
 ***
 
-### Tools
+## Tools
 
 
 ***
 
-### Other
+## Other
 
 [List of CTF practice sites](http://captf.com/practice-ctf/)
