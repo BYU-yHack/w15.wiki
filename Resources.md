@@ -1,9 +1,5 @@
-# Resources
 This page consists of a list of useful materials to hone your exploiting skills.
-
-
 ***
-
 ## Wargames
 Legal practice websites or servers for training.
 
@@ -19,7 +15,8 @@ Narnia is a good introduction to buffer overflow attacks.
 
 **Difficulty:** Beginner to Advanced
 
-**Link:** [http://overthewire.org/wargames/](http://overthewire.org/wargames/)
+**Link:** [http://overthewire.org/wargames/](http://overthewire.org/wargames/)  
+
 
 
 ### Smash The Stack
@@ -61,7 +58,7 @@ IO is good practice for buffer overflow.
 **Link:** [http://www.cs.virginia.edu/~evans/cs216/guides/x86.html](http://www.cs.virginia.edu/~evans/cs216/guides/x86.html)
 
 
-### Intro to Shellcodeing
+### Intro to Shellcoding
 
 **About:** A thorough guide to creating and inserting shell codes, and exploiting buffer overflows.
 
@@ -78,7 +75,7 @@ IO is good practice for buffer overflow.
 
 ### Nmap Security Scanner
 
-**About:** A strong open sourced network/port scanner. Also comes with it's own updated version of netcat, ncat.
+**About:** A strong open sourced network/port scanner. Also comes with its own updated version of netcat, ncat.
 This is a command-line tool, but a GUI version is available as ZenMap
 
 **Link:** [http://nmap.org/](http://nmap.org/)
