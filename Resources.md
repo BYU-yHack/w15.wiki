@@ -64,6 +64,13 @@ IO is good practice for buffer overflow.
 
 **Link:** [http://www.rootsecure.net/content/downloads/pdf/intro_to_shellcoding.pdf](http://www.rootsecure.net/content/downloads/pdf/intro_to_shellcoding.pdf)
 
+
+### Scripting with Bash
+
+**About:** A quick tour of scripting with bash, written in bash, from Learn X in Y Minutes.
+
+**Link:** [http://learnxinyminutes.com/docs/bash/](http://learnxinyminutes.com/docs/bash/)
+
 ***
 
 ## Videos
