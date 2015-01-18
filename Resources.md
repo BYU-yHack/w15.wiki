@@ -41,11 +41,21 @@ IO is good practice for buffer overflow.
 
 ### RingZer0 CTF
 
-**About** RingZer0 Team's online CTF requires registration, but provides many challenges ordered by type, of many levels of difficulty. If you fill out a writeup of your work after you complete a challenge, you will receive coins redeemable for hints in other challenges.
+**About:** RingZer0 Team's online CTF requires registration, but provides many challenges ordered by type, of many levels of difficulty. If you fill out a writeup of your work after you complete a challenge, you will receive coins redeemable for hints in other challenges.
 
 **Difficulty:** Beginner to Advanced
 
 **Link:** [http://ringzer0team.com/](http://ringzer0team.com/)
+
+
+### Mystery Twister C3 (MTC3)
+
+**About:** An international contest focused solely on cryptography, held by the CrypTool people.
+
+**Difficulty:** Beginner to Advanced
+
+**Link:** [https://www.mysterytwisterc3.org/en/](https://www.mysterytwisterc3.org/en/)
+
 
 ***
 
@@ -101,6 +111,12 @@ This is a command-line tool, but a GUI version is available as ZenMap
 
 **Link:** [https://www.wireshark.org/](https://www.wireshark.org/)
 
+
+### CrypTool
+
+**About:** A visual tool for understanding and using cryptography.
+
+**Link:** [https://www.cryptool.org/en/cryptool2-en](https://www.cryptool.org/en/cryptool2-en)
 
 ***
 
