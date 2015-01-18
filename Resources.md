@@ -79,6 +79,22 @@ IO is good practice for buffer overflow.
 This is a command-line tool, but a GUI version is available as ZenMap
 
 **Link:** [http://nmap.org/](http://nmap.org/)
+
+
+### PuTTY
+
+**About:** A free and open sourced terminal emulator for windows that can work with SSH, SCP, Telent, and rlogin.
+
+**Link:** [http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
+
+
+### Wireshark
+
+**About:** Wireshark is a free and open sourced packet analyzer.
+
+**Link:** [https://www.wireshark.org/](https://www.wireshark.org/)
+
+
 ***
 
 ## Other
