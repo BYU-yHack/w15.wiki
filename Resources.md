@@ -81,6 +81,13 @@ IO is a good mix of exploitation.
 
 **Link:** [http://learnxinyminutes.com/docs/bash/](http://learnxinyminutes.com/docs/bash/)
 
+
+### Format Strings Referance
+
+**About:** A intro guide to format strings vulnerabilities.
+
+**Link:** [Format string reference](http://www.cis.syr.edu/~wedu/Teaching/cis643/LectureNotes_New/Format_String.pdf)
+
 ***
 
 ## Videos
@@ -123,5 +130,4 @@ This is a command-line tool, but a GUI version is available as ZenMap
 ## Other
 
 [List of CTF practice sites](http://captf.com/practice-ctf/)
-<br />
-[Format string reference](http://www.cis.syr.edu/~wedu/Teaching/cis643/LectureNotes_New/Format_String.pdf)
+
