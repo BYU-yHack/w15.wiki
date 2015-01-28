@@ -18,11 +18,11 @@ Here you can claim a date to present, and explain a bit on what you will be doin
 
 ### Jan 28th
 
-**Topic:**
+**Topic:** 
 
-**Presenter:**
+**Presenter:** 
 
-**Details:**
+**Details:** 
 
 
 ### Feb 4th
@@ -36,11 +36,11 @@ Here you can claim a date to present, and explain a bit on what you will be doin
 
 ### Feb 11th
 
-**Topic:**
+**Topic:** Eggshells and Environment Variables.
 
-**Presenter:**
+**Presenter:** Jordan Whitehead
 
-**Details:**
+**Details:** So you can overwrite the EIP... what now? We will talk about places we can insert our shell code, and ways to get the program to run it.
 
 
 ### February 18th
