@@ -23,7 +23,7 @@ Narnia is a good introduction to buffer overflow attacks.
 
 **About:** Smash the Stack is another collection of wargames.
 
-IO is good practice for buffer overflow.
+IO is a good mix of exploitation.
 
 **Difficulty:** Medium to Advanced
 
