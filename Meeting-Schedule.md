@@ -40,7 +40,7 @@ Here you can claim a date to present, and explain a bit on what you will be doin
 
 **Presenter:** Jordan Whitehead
 
-**Details:** So you can overwrite the EIP... what now? We will talk about places we can insert our shell code, and ways to get the program to run it.
+**Details:** You've realized that through overflow, format strings, or some other vulnerability you  can overwrite the EIP... what now? We will talk about places we can insert our shellcode, and ways to get the program to run it. If we have time we can also talk about the process behind writing your own shellcode.
 
 
 ### February 18th
