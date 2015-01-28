@@ -3,15 +3,15 @@ This is the Winter 2015 meeting schedule. Here you can propose topics you would 
 
 ***
 
-## Schedule
+## Schedule 2015
 
 Here you can claim a date to present, and explain a bit on what you will be doing, so others can be prepared.
 
 ### Jan 21st
 
-**Topic:**
+**Topic:** Format Strings
 
-**Presenter:**
+**Presenter:** Brent Roberts
 
 **Details:**
 
