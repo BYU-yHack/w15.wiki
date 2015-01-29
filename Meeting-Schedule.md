@@ -40,7 +40,7 @@ Here you can claim a date to present, and explain a bit on what you will be doin
 
 **Presenter:** Dan Bunker
 
-**Details:** So you've hardened your firewall, you've set up Fail2Ban to ward off brute-force offenders, enabled ssh login by public key only, and you stay on top of security patches and updates; your server is bullet-proof. But what about the zero-days? How can you tell if someone has broken in to your server? If they have, how can you tell which files were compromised? Do you need to scrap the whole server and start over? Learn how to set up [Tripwire](http://www.linuxsecurity.com/content/view/117563/171/) on Linux. We'll also open up discussion and look at whether there are ways around Tripwire.
+**Details:** So you've hardened your firewall, you've set up Fail2Ban to ward off brute-force offenders, you've enabled ssh login by public key only, and you stay on top of security patches and updates; your server is bullet-proof. But what about the zero-days? How can you tell if someone has broken in to your server? If they have, how can you tell which files were compromised? Has someone left an egg on your server? Do you need to scrap the whole server and start over? Learn how to set up [Tripwire](http://www.linuxsecurity.com/content/view/117563/171/) on Linux. We'll also open up discussion and look at whether there are ways around Tripwire.
 
 
 ### February 18th
