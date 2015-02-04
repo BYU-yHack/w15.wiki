@@ -81,6 +81,14 @@ IO is a good mix of exploitation.
 
 **Link:** [http://www.safemode.org/files/zillion/shellcode/doc/Writing_shellcode.html](http://www.safemode.org/files/zillion/shellcode/doc/Writing_shellcode.html)
 
+
+### 64 Bits Linux Stack Based Buffer Overflow
+
+**About:** Exactly what is sounds like.
+
+**Link:** [http://www.intelligentexploit.com/articles/64-bits-Linux-Stack-Based-Buffer-Overflow.pdf](http://www.intelligentexploit.com/articles/64-bits-Linux-Stack-Based-Buffer-Overflow.pdf)
+
+
 ### Scripting with Bash
 
 **About:** A quick tour of scripting with bash, written in bash, from Learn X in Y Minutes.
