@@ -31,7 +31,7 @@ Here you can claim a date to present, and explain a bit on what you will be doin
 
 **Presenter:** Jordan Whitehead
 
-**Details:** You've realized that through overflow, format strings, or some other vulnerability you  can overwrite the EIP... what now? We will talk about places we can insert our shellcode, and ways to get the program to run it. We will also have an introduction to the tricks behind writing your own shellcode.
+**Details:** Real life buffer overflow is made hard for a few reasons. Modern compilers, non-executable stacks, input sanitation, 64 bit machines. We will talk about ways to look at these obstacles, other places we can insert our shellcode, and ways to get the program to run it. We will also have an introduction to the tricks behind writing our own shellcode, to have even more control.
 
 
 ### Feb 11th
