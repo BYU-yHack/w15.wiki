@@ -75,6 +75,12 @@ IO is a good mix of exploitation.
 **Link:** [http://www.rootsecure.net/content/downloads/pdf/intro_to_shellcoding.pdf](http://www.rootsecure.net/content/downloads/pdf/intro_to_shellcoding.pdf)
 
 
+### Writing Shellcode
+
+**About:** A good guide on writing shellcode for many different situations! Very well put together.
+
+**Link:** [http://www.safemode.org/files/zillion/shellcode/doc/Writing_shellcode.html](http://www.safemode.org/files/zillion/shellcode/doc/Writing_shellcode.html)
+
 ### Scripting with Bash
 
 **About:** A quick tour of scripting with bash, written in bash, from Learn X in Y Minutes.
