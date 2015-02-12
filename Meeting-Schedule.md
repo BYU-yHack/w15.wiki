@@ -45,11 +45,11 @@ Here you can claim a date to present, and explain a bit on what you will be doin
 
 ### February 18th
 
-**Topic:**
+**Topic:** Secure Software
 
-**Presenter:**
+**Presenter:** Garrett Hyde
 
-**Details:**
+**Details:** Some basic examples of how **NOT** to write "secure" software.
 
 
 ### Feb 25th
