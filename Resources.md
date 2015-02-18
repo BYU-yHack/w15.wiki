@@ -3,7 +3,7 @@ This page consists of a list of useful materials to hone your exploiting skills.
 
 * [Wargames](https://github.com/BYU-yHack/w15/wiki/Wargames)
 * [Reading](https://github.com/BYU-yHack/w15/wiki/Reading)
-* [Videos](https://github.com/BYU-yHack/w15/wiki/Videos)
+* Videos
 * [Tools](https://github.com/BYU-yHack/w15/wiki/Tools)
 * [Other](https://github.com/BYU-yHack/w15/wiki/Other)
 
