@@ -60,11 +60,39 @@ Here you can claim a date to present, and explain a bit on what you will be doin
 
 **Details:**
 
+### Mar 4th
 
+**Topic:** 
 
+**Presenter:** 
+
+**Details:** 
+
+### Mar 11th
+
+**Topic:** 
+
+**Presenter:** 
+
+**Details:** 
+
+### Mar 18th
+
+**Topic:** 
+
+**Presenter:** 
+
+**Details:** 
 
 ***
 
+### Mar 25th
+
+**Topic:** 
+
+**Presenter:** 
+
+**Details:** 
 ## Proposed topics
 
 Here you can propose topics you would like to learn about, with some detail or examples.
