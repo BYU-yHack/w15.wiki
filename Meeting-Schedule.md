@@ -95,3 +95,7 @@ Here you can claim a date to present, and explain a bit on what you will be doin
 ## Proposed topics
 
 Here you can propose topics you would like to learn about, with some detail or examples.
+
+**Topic:** Reverse Tunnel with Shell Shock 
+
+**Presenter:** Mike Weaver
