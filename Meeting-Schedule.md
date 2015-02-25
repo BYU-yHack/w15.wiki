@@ -54,11 +54,11 @@ Here you can claim a date to present, and explain a bit on what you will be doin
 
 ### Feb 25th
 
-**Topic:**
+**Topic:** Heap Overflows
 
-**Presenter:**
+**Presenter:** Dr. Seamons
 
-**Details:**
+**Details:** We will look at a few sample programs we can try and exploit taken from the "Art of Exploitation" that you might find interesting.
 
 ### Mar 4th
 
