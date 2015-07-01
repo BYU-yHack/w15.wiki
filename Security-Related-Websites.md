@@ -10,4 +10,3 @@
 [Schneier On Security](https://www.schneier.com/)<br>
 [Red Hat Security](https://securityblog.redhat.com/)<br>
 [The Register - Security](http://www.theregister.co.uk/security/)<br>
-[OWASP Mantra](http://www.getmantra.com/index.html)<br>
